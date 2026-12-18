@@ -8,7 +8,7 @@ Developed with [ASP.NET](https://dotnet.microsoft.com/en-us/apps/aspnet) for an 
 ![Diagram1](https://github.com/liviumocanup/streamphony-asp-net/blob/main/demo/main.png)
 
 ## Prerequisites
-1. .NET SDK: The project requires the .NET 5.0 SDK or later. Check your installed version with `dotnet --version`. If you need to install it or update it, you can download the SDK from [the official .NET download page](https://dotnet.microsoft.com/download).
+1. .NET SDK: The project requires the .NET 8 SDK. Check your installed version with `dotnet --version`. If you need to install it or update it, you can download the SDK from [the official .NET download page](https://dotnet.microsoft.com/download).
 
 2. **Docker**: Since the project uses SQL Server running in a Docker container, Docker Desktop must be installed on your machine. Docker is used to create, manage, and run containers on Windows, macOS, and Linux. Download Docker Desktop from [the official Docker website](https://www.docker.com/).
 
